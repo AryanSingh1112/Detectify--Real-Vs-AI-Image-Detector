@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## 🚀 Detectify – AI-Generated Content & Image Detection Platform:
 
-## Getting Started
+Detectify is a modern AI-powered web platform that detects whether  images are AI-generated or human-created. It assigns a probability score and provides a confidence analysis to help users verify content authenticity.
 
-First, run the development server:
+🎯 Built for content creators, educators, and businesses fighting misinformation & AI misuse.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Live Demo:**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+https://detectify-sepia.vercel.app/
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+## Features:
 
-To learn more about Next.js, take a look at the following resources:
+1. AI vs Human Detection for images
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. Confidence scoring system
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. Fast and intuitive UI
 
-## Deploy on Vercel
+4. Secure authentication system (Clerk) and backend design.
+  
+5. Fully responsive design
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Tech Stack:
+
+**Frontend**: 	Next.js, React, TypeScript, Tailwind CSS
+**Backend**:	Convex
+**Authentication**	Clerk
+**AI Model**:	Huggingface Models / Local analysis
+**Deployment**:	Vercel
+
+
+## Screenshots:
+
+<img width="1916" height="893" alt="Screenshot 2025-10-28 184824" src="https://github.com/user-attachments/assets/cd85cdda-00c5-4c42-8d6a-3bd8bc0cd25e" />
+<img width="1903" height="902" alt="Screenshot 2025-10-28 184747" src="https://github.com/user-attachments/assets/6a599853-0958-47ce-9781-1d56cf5373c0" />
+
